@@ -1,0 +1,438 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/tr/html4/loose.dtd">
+<html>
+
+<head>
+ <title>Tricell Laboratories Inc.</title>
+
+<!-- COMMON JAVASCRIPT FILES -->
+<script language="JavaScript" type="text/javascript" src="scripts/leftmenu.js"></script>
+
+<!-- COMMON CSS FILES -->
+ <link rel="stylesheet" href="css/index.css" />
+ <link rel="stylesheet" href="css/leftmenu.css" />
+
+<!-- INDIVIDUAL CSS FILES -->
+ <style>
+/* #infomiddle rule is empty. */
+/* #personnel
+ {
+	width: 728px;
+	padding: 0px;
+	border: 0px;
+	border-collapse: collapse;
+ }*/
+ #photocol
+ {
+	width: 166px;
+	/* padding: 0px; */
+	/* border: 0px solid; */
+ }
+ #photobox
+ {
+	width: 164px;
+	/* padding: 0px; */
+	border: 1px solid;
+	border-color: #000000;
+ }
+ #employeecode
+ {
+	width: 166;
+	height: 50;
+	text-align: center;
+	vertical-align: middle;
+	background-color: #c5f7ff;
+	font-size: 13px;
+	font-weight: bold;
+	color: #686868;
+ }
+ #securitylevel
+ {
+	width: 166px;
+	height: 100;
+	text-align: center;
+	vertical-align: middle;
+	background-color: #70b8c3;
+/* color: #000000; */
+	font-size: 13px;
+	font-weight: bold;
+	padding: 6px;
+ }
+ .tablespacer
+ {
+	width: 245px;
+	height: 10px;
+ }
+ td.variablecol
+ {
+ 	width: 135px;
+	height: 30px;
+	text-align: right;
+	vertical-align: middle;
+	font-size: 12px;
+	font-weight: bold;
+	color: #686868;
+ }
+ td.valuecol
+ {
+	width: 245px;
+	height: 29px;
+	text-align: left;
+	vertical-align: middle;
+	font-size: 16px;
+	font-weight: bold;
+	/* color: #000000; */
+ }
+ .blackline
+ {
+	height: 1px;
+	background-color: #000000;
+ }
+ </style>
+</head>
+
+<body>
+
+<!-- LEFT MENU START -->
+<div id="leftsidebar" class="sidebar">
+	<a href="javascript:void(0)" class="closemenubutton" onClick="javascript:closeMenu()">X</a>
+	<b><a href="company_presentation.html">Company Presentation</a></b>
+		<a href="pharmaceutical_research.html">1. Pharmaceutical Research</a>
+		<a href="natural_resources.html">2. Natural Resources</a>
+		<a href="shipping.html">3. Shipping</a>
+	<p />
+	<b><a href="history.html">History</a></b>
+	<p />
+	<b><a href="headquarters.html">Headquarters</a></b>
+		<a href="board_of_directors.html">Board of Directors</a>
+		<a href="international_suppliers.html">International Suppliers</a>
+		<a href="kijuju_laboratory.html">Kijuju Laboratory</a>
+		<a href="mariehamn_data_lab.html">Mariehamn Data Lab</a>
+	<p />
+	<b><a href="personnel_registry.html">Personnel Registry</a></b>
+</div>
+<!-- LEFT MENU END -->
+
+<!----------- HEADER START ----------->
+<!-- HEADER CONTAINER START -->
+
+<!-- SITEMAP START -->
+<div id="menubuttoncontainer"
+	<button class="openmenubutton" onClick="openMenu()">Sitemap</button>
+</div>
+<!-- SITEMAP END -->
+
+<div id="headercontainer">
+
+	<!-- CONTAINER LEFT START -->
+	<div id="headerleft">
+		<img id="headerlogo" src="images/logo.gif" alt="Tricell Laboratories Inc."/>
+	</div>
+	<!-- CONTAINER LEFT END -->
+
+	<!-- CONTAINER MIDDLE START -->
+	<div id="headermiddle">
+		<!-- Inner table Social Icons start -->
+		<table>
+		 <tr>
+		  <td class="socialicon"><a href="https://www.facebook.com"><img src="images/social_fb.gif" alt="Facebook" /></a></td>
+		  <td class="socialicon"><a href="https://www.instagram.com"><img src="images/social_insta.gif" alt="Instagram" /></a></td>
+		  <td class="socialicon"><a href="https://www.twitter.com"><img src="images/social_twitter.gif" alt="Twitter" /></a></td>
+		  <td class="socialicon"><a href="https://www.youtube.com"><img src="images/social_youtube.gif" alt="Youtube" /></a></td>
+		  <td class="socialicon"><a href="https://www.pinterest.com"><img src="images/social_pin.gif" alt="Pinterest" /></a></td>
+		  <td class="socialicon"><a href="https://www.snapchat.com"><img src="images/social_snap.gif" alt="Snapchat" /></a></td>
+		 </tr>
+		</table>
+		<!-- Inner table Social Icons end -->
+	</div>
+	<!-- CONTAINER MIDDLE END -->
+
+	<!-- CONTAINER RIGHT START -->
+	<div id="headerright">
+		<!-- Inner table Contact info start -->
+		<table>
+		 <tr>
+		  <td colspan="2" height="20" align="center" valign="top"><font class="contactheading">TRICELL LABORATORIES</font></td>
+		 </tr>
+		 <tr>
+		  <td class="contacticon"><img src="images/contact_phone.gif" alt="Phone number" /></td>
+		  <td class="contactinfo">+324 (555)-541 236</td>
+		 </tr>
+		 <tr>
+		  <td class="contacticon"><img src="images/contact_fax.gif" alt="Fax number" /></td>
+		  <td class="contactinfo">+324 (555)-543 626</td>
+		 </tr>
+		 <tr>
+		  <td class="contacticon"><img src="images/contact_mail.gif" alt="Email adress" /></td>
+		  <td class="contactinfo">office@tricell.com</td>
+		 </tr>
+		 <tr>
+		  <td class="contacticon"><img src="images/contact_web.gif" alt="Webadress" /></td>
+		  <td class="contactinfo">www.tricell.com</td>
+		 </tr>
+		</table>
+		<!-- Inner table Contact info end -->
+	</div>
+	<!-- CONTAINER RIGHT END -->
+</div>
+<div style="clear: both;"></div>
+<!-- HEADER CONTAINER END -->
+
+
+
+<!-- MENU START -->
+<div id="mainmenu">
+
+	<!-- BACK BUTTON START -->
+	<div class="menuitem">
+	<table>
+	 <tr>
+	  <td class="mainmenuicon"><a href="personnel_registry.html"><img src="images/menu_back.png" alt="Back" /></a></td>
+	  <td class="mainmenudivider"></td>
+	 </tr>
+	</table>
+	</div>
+	<!-- BACK BUTTON END -->
+
+	<!-- MENU ITEM START -->
+	<div class="menuitem">
+	<table>
+	 <tr>
+	  <td class="mainmenuicon"><img src="images/menu_company.png" alt="Company presentation" border="0" /></td>
+	  <td class="mainmenutext"><a href="company_presentation.html">Company Presentation</a></td>
+	  <td class="mainmenudivider"></td>
+	 </tr>
+	</table>
+		<!-- SUB MENU START -->
+		<div class="menudropitem">
+		<table>
+		 <tr><td class="mainmenudroptext"><a href="pharmaceutical_research.html">Pharmaceutical Research</a></td></tr>
+		 <tr><td class="mainmenudroptext"><a href="natural_resources.html">Natural Resources</a></td></tr>
+		 <tr><td class="mainmenudroptext"><a href="shipping.html">Shipping</a></td></tr>
+		</table>
+		</div>
+		<!-- SUB MENU END -->
+	</div>
+	<!-- MENU ITEM END -->
+
+	<!-- MENU ITEM START -->
+	<div class="menuitem">
+	<table>
+	 <tr>
+	  <td class="mainmenuicon"><img src="images/menu_history.png" alt="History" border="0" /></td>
+	  <td class="mainmenutext"><a href="history.html">History</a></td>
+	  <td class="mainmenudivider"></td>
+	 </tr>
+	</table>
+	</div>
+	<!-- MENU ITEM END -->
+
+	<!-- MENU ITEM START -->
+	<div class="menuitem">
+	<table>
+	 <tr>
+	  <td class="mainmenuicon"><img src="images/menu_board.png" alt="Board of Directors" border="0" /></td>
+	  <td class="mainmenutext"><a href="headquarters.html">Headquarters</a></td>
+	  <td class="mainmenudivider"></td>
+	 </tr>
+	</table>
+		<!-- SUB MENU START -->
+		<div class="menudropitem">
+		<table>
+		 <tr><td class="mainmenudroptext"><a href="board_of_directors.html">Board of Directors</a></td></tr>
+		 <tr><td class="mainmenudroptext"><a href="international_suppliers.html">International Suppliers</a></td></tr>
+		 <tr><td class="mainmenudroptext"><a href="kijuju_laboratory.html">Kijuju Laboratory</a></td></tr>
+		 <tr><td class="mainmenudroptext"><a href="mariehamn_data_lab.html">Mariehamn Data Lab</a></td></tr>
+		</table>
+		</div>
+		<!-- SUB MENU END -->
+	</div>
+	<!-- MENU ITEM END -->
+
+	<!-- MENU ITEM START -->
+	<div class="menuitem">
+	<table>
+	 <tr>
+	  <td class="mainmenuicon"><img src="images/menu_personnel.png" alt="Personnel Registry" border="0" /></td>
+	  <td class="mainmenutext"><a href="personnel_registry.html">Personnel Registry</a></td>
+	 </tr>
+	</table>
+	</div>
+	<!-- MENU ITEM END -->
+
+</div>
+<div style="clear: both;"></div>
+<!-- MENU END -->
+<!----------- HEADER END ----------->
+
+
+<!-- YTTRE TABELL START -->
+
+<div class ="infodiv">
+
+<h1>Personnel File - IT26-08</h1>
+
+	<!-- MELLANTABELL START -->
+
+	<table id="infomiddle">
+	 <tr>
+	  <td width="166" valign="top">
+
+		<!-- INRE TABELL FOTO START -->
+		
+		<table id="photocol">
+		 <tr>
+		  <td id="photobox"><img src="photos/IT26-08.jpg" width="164" alt="IT26-08" /></td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td id="employeecode">EMPLOYEE CODE:</br><span style="color: #000000; font-size: 18px;">IT26-08</span></td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td id="securitylevel">SECURITY CLEARENCE LEVEL:</br><span style="font-size: 50px;">C</span></td>
+		 </tr>
+		</table>
+
+		<!-- INRE TABELL FOTO SLUT -->
+
+	  </td>
+	  <td width="135" valign="top">
+
+		<!-- INRE TABELL VARIABLER START -->
+
+		<table>
+		 <tr>
+		  <td class="variablecol">NAME : &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+ 		 <tr>
+		  <td class="variablecol">DATE OF BIRTH : &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="variablecol">SEX : &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="variablecol">BLOOD TYPE : &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="variablecol">HEIGHT : &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="variablecol">WEIGHT : &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="variablecol">DEPARTMENT : &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="variablecol">RANK : &nbsp;</td>
+		 </tr>
+		</table>
+
+		<!-- INRE TABELL VARIABLER SLUT -->
+
+	  </td>
+	  <td width="245" valign="top">
+
+		<!-- INRE TABELL VÄRDEN START -->
+
+		<table>
+		 <tr>
+		  <td class="valuecol">LUCIFER</td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="valuecol">13.09.1988</td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="valuecol">MALE</td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="valuecol">AB-</td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="valuecol">192cm</td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="valuecol">86kg</td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="valuecol">MEDICAL DATA DEPARTMENT</td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="valuecol">JUNIOR DATA ANALYST</td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		</table>
+
+		<!-- INRE TABELL VÄRDEN SLUT -->
+
+	  </td>
+	 </tr>
+	</table>	
+
+	<!-- MELLANTABELL SLUT -->
+
+</div>
+
+<!-- YTTRE TABELL SLUT -->
+
+
+
+<!-- YTTRE TABELL START -->
+
+<div class ="infodiv">
+
+<h1>Background</h1>
+Originally God's favorite archangel Samael, Lucifer rebelled against his father and was cast down to rule Hell for eons as punishment. Bored and bitter, he abandoned his throne for
+a permanent vacation in Los Angeles, opening the nightclub Lux and working as an LAPD consultant.	
+</div>
+
+<!-- YTTRE TABELL SLUT -->
+
+
+<!-- YTTRE TABELL START -->
+
+<div class ="infodiv">
+
+<h1>Strengths</h1>
+He possesses immense superhuman strength, total immunity to human weapons, and divine wings that allow him to fly between realms. He can hypnotize people into confessing their deepest desires, has an irresistible charm, and holds a strict code never to tell a lie.	
+</div>
+
+<!-- YTTRE TABELL SLUT -->
+
+
+<!-- YTTRE TABELL START -->
+
+<div class ="infodiv">
+
+<h1>Weaknesses</h1>
+He becomes completely vulnerable and physically human whenever detective Chloe Decker is near, meaning he can bleed and die from normal wounds. His angelic body physically changes based on his own subconscious guilt, and he remains susceptible to ancient weapons forged in Hell.	
+</div>
+
+<!-- YTTRE TABELL SLUT -->
+
+
+</body>
+
+
+</html>
